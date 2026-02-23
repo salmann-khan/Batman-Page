@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background: #8B0000;
+    overflow-x: hidden;
+}
+
+a{
+    text-decoration: none;
+}
+
+header{
+    width: 100vw;
+    height: 100vh;
+    background-image: url('images/the_batman_wallpaper_hd_by_ruben111416_df9z1d8-pre.jpg');
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+.header-content{
+    margin-bottom: 150px;
+    color: #fff;
+    text-align: center;
+}
+
+.header-content h2{
+    font-size: 4vmin;
+}
+.line{
+    width: 150px;
+    height: 4px;
+    background: #8B0000;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+.header-content h1{
+    font-size: 7vmin;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.btn{
+    padding: 8px 15px;
+    background: #660000;
+    border-radius: 30px;
+    color: #fff;
+    opacity: 0.6;
+    transition: .5s;
+}
+.btn:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+
+section{
+    width: 100%;
+    height: 100%;
+    margin: 80px auto;
+}
+.title{
+    text-align: center;
+    font-size: 4vmin;
+    color: #006823;
+}
+.row{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+.row .col img{
+    width: 50%;
+}
+.row .col{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.events .row{
+    margin-top: 50px;
+}
+h4{
+    font-size: 3vmin;
+    color: #ffffff;
+    margin: 20px auto;
+}
+p{
+    color: #8f8e8e;
+    padding: 0px 40px;
+}
+.events .btn{
+    background: #660000;
+    margin-top: 20px;
+    border: 1px solid white;
+}
+.title h1{
+    color: #ffffff;
+}
+footer{
+    width: 100%;
+    min-height: 200px;
+    padding: 20px 80px;
+    margin: 0;
+    background: #660000;
+    text-align: center;
+}
+footer p{
+    color: white;
+    margin: 20px auto;
+}
+img{
+    transition: transform .3s ease;
+}
+img:hover{
+    transform: scale(1.1);
+}
+@media screen and (max-width: 700px) {
+    .row{
+        flex-direction: column;
+    }
+    .row .col{
+        margin: 20px auto;
+    }
+    .col img{
+        max-width: 90%;
+    }   
+    footer{
+        padding: 10px;
+    }
+}
